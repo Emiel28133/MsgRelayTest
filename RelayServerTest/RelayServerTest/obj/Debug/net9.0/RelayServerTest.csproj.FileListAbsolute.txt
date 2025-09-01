@@ -1,0 +1,14 @@
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\bin\Debug\net9.0\RelayServerTest.exe
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\bin\Debug\net9.0\RelayServerTest.deps.json
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\bin\Debug\net9.0\RelayServerTest.runtimeconfig.json
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\bin\Debug\net9.0\RelayServerTest.dll
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\bin\Debug\net9.0\RelayServerTest.pdb
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.AssemblyInfoInputs.cache
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.AssemblyInfo.cs
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.csproj.CoreCompileInputs.cache
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.dll
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\refint\RelayServerTest.dll
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.pdb
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\RelayServerTest.genruntimeconfig.cache
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RelayServerTest\RelayServerTest\obj\Debug\net9.0\ref\RelayServerTest.dll

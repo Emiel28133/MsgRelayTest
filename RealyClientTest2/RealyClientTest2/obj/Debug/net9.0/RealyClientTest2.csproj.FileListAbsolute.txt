@@ -1,0 +1,14 @@
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\bin\Debug\net9.0\RealyClientTest2.exe
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\bin\Debug\net9.0\RealyClientTest2.deps.json
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\bin\Debug\net9.0\RealyClientTest2.runtimeconfig.json
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\bin\Debug\net9.0\RealyClientTest2.dll
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\bin\Debug\net9.0\RealyClientTest2.pdb
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.AssemblyInfoInputs.cache
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.AssemblyInfo.cs
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.csproj.CoreCompileInputs.cache
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.dll
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\refint\RealyClientTest2.dll
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.pdb
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\RealyClientTest2.genruntimeconfig.cache
+C:\Users\emiel\Documents\MA\repositories\MsgRelayTest\RealyClientTest2\RealyClientTest2\obj\Debug\net9.0\ref\RealyClientTest2.dll
